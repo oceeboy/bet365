@@ -1,6 +1,6 @@
 export const profile_data = {
   name: 'Waddypicks7878',
-  balance: 200 + 12180,
-  withdrawable: 200 + 12180,
+  balance: 100,
+  withdrawable: 100,
   betCredits: 0,
 };
