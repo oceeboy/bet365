@@ -308,35 +308,60 @@ const kolding_if_team = team(
   'Kolding IF',
   'https://content001.bet365.com/SoccerSilks/Kolding_Home_Front_2627.svg',
 );
+
+const us_Latinacalcio = team(
+  't5',
+  'US Latina Calcio',
+  'https://content001.bet365.com/SoccerSilks/Latina_Calcio_Home_Front_2627.svg',
+);
+
+const grosseto = team(
+  't6',
+  'Grosseto',
+  'https://content001.bet365.com/SoccerSilks/Soccer_Generic_Solid_Red_Front.svg',
+);
+
+const ac_reggiana = team(
+  't7',
+  'AC Reggiana',
+  'https://content001.bet365.com/SoccerSilks/Reggiana%20Home%2024-25.svg',
+);
+
+const as_ostia_mare = team(
+  't8',
+  'AS Ostia Mare',
+  'https://content001.bet365.com/SoccerSilks/AS_Ostiamare_Home_2026_27_Front.svg',
+);
+
 export const bet_data: BetData[] = [
   // 1. every leg pending, match not started -> PENDING
   {
     id: 'bet-1',
     type: 'double',
-    stake: 300,
+    stake: 250,
     returns: 76500,
-    status: 'won',
+    status: 'pending',
     selections: [
       selection(
         's1',
         'Draw 2-2',
         17,
-        'won',
-        fixture('f1', ab_team, vejle, 'Fri 27 Nov', '18:00', 'finished', [2, 2]),
+        'pending',
+        fixture('f1', us_Latinacalcio, grosseto, 'Mon 30 Nov', '19:30', 'pending', [2, 2]),
       ),
       selection(
         's2',
-        'Hvidovre IF 2-1',
+        'Draw 1-1',
         15,
-        'won',
-        fixture('f2', hvidovre_if, kolding_if_team, 'Fri 27 Nov', '18:00', 'finished', [2, 1]),
+        'pending',
+        fixture('f2', ac_reggiana, as_ostia_mare, 'Mon 30 Nov', '19:45', 'pending', [2, 1]),
       ),
     ],
   },
   // {
   //   id: 'bet-2',
   //   type: 'double',
-  //   stake: 300,
+  //   stake: 500,
   //   returns: 45000,
   //   status: 'won',
   //   selections: [
@@ -512,7 +537,7 @@ export const bet_data: BetData[] = [
 
 // live cash-out offers keyed by bet id (comes from your odds/cashout service, not BetData)
 export const cashout_offers: Record<string, number> = {
-  'bet-1': 300.0,
+  'bet-1': 250.0,
   'bet-2': 41.5,
   'bet-7': 18.2,
 };
