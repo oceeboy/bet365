@@ -8,7 +8,7 @@ import { useState } from 'react';
 type TabType = 'Open' | 'Live' | 'Settled';
 
 const cashout_offers: Record<string, number> = {
-  'bet-1': 250.0,
+  'bet-1': 400.0,
   'bet-2': 41.5,
   'bet-7': 18.2,
 };
@@ -47,8 +47,8 @@ export function CashoutPage({ word }: { word?: string }) {
     {
       id: 'bet-1',
       type: 'double',
-      stake: 250,
-      returns: 250 * 11 * 8,
+      stake: 400,
+      returns: 400 * 11 * 8,
       status: 'won',
       selections: [
         selection(
