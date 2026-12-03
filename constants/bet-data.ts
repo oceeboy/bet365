@@ -333,31 +333,58 @@ const as_ostia_mare = team(
   'https://content001.bet365.com/SoccerSilks/AS_Ostiamare_Home_2026_27_Front.svg',
 );
 
+// new technique to create bet data with different scenarios
+
+const home_1 = team(
+  't25',
+  'Annecy',
+  '	https://content001.bet365.com/SoccerSilks/Annecy_Home_Front_26_27.svg',
+);
+
+const away_1 = team(
+  't26',
+  'Laval',
+  '	https://content001.bet365.com/SoccerSilks/Laval_Away_Front_2627.svg',
+);
+
+const home_2 = team(
+  't27',
+  'Grenoble',
+  'https://content001.bet365.com/SoccerSilks/GrenobleFoot_Home_Front_26_27.svg',
+);
+
+const away_2 = team(
+  't28',
+  'Guingamp',
+  'https://content001.bet365.com/SoccerSilks/Guingamp_Home_Front_26_27.svg',
+);
+
 export const bet_data: BetData[] = [
   // 1. every leg pending, match not started -> PENDING
   {
     id: 'bet-1',
     type: 'double',
-    stake: 250,
-    returns: 250 * 25 * 8,
+    stake: 350,
+    returns: 350 * 15 * 8,
     status: 'pending',
     selections: [
       selection(
         's1',
-        'US Latina Calcio 4-1',
-        25,
+        `Draw 2-2`,
+        8,
         'pending',
-        fixture('f1', us_Latinacalcio, grosseto, 'Mon 30 Nov', '19:30', 'pending', [4, 1]),
+        fixture('f1', home_1, away_1, 'Fri 04 Dec', '19:00', 'pending', [2, 1]),
       ),
       selection(
         's2',
-        'AC Reggiana 2-0',
-        8,
+        `${`Draw 3-3`}`,
+        15,
         'pending',
-        fixture('f2', ac_reggiana, as_ostia_mare, 'Mon 30 Nov', '19:45', 'pending', [2, 0]),
+        fixture('f2', home_2, away_2, 'Fri 04 Dec', '19:00', 'pending', [3, 2]),
       ),
     ],
   },
+
   // {
   //   id: 'bet-2',
   //   type: 'double',
@@ -537,7 +564,7 @@ export const bet_data: BetData[] = [
 
 // live cash-out offers keyed by bet id (comes from your odds/cashout service, not BetData)
 export const cashout_offers: Record<string, number> = {
-  'bet-1': 250.0,
+  'bet-1': 350.0,
   'bet-2': 41.5,
   'bet-7': 18.2,
 };
