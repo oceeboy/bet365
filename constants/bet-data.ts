@@ -337,26 +337,26 @@ const as_ostia_mare = team(
 
 const home_1 = team(
   't25',
-  'Annecy',
-  '	https://content001.bet365.com/SoccerSilks/Annecy_Home_Front_26_27.svg',
+  'Arminia Bielefeld',
+  'https://content001.bet365.com/SoccerSilks/ArminiaBielfeld_Home_Front_2026.svg',
 );
 
 const away_1 = team(
   't26',
-  'Laval',
-  '	https://content001.bet365.com/SoccerSilks/Laval_Away_Front_2627.svg',
+  'Dynamo Dresden',
+  'https://content001.bet365.com/SoccerSilks/Dyanmo_Dresden_Home_Front_26_27.svg',
 );
 
 const home_2 = team(
   't27',
-  'Grenoble',
-  'https://content001.bet365.com/SoccerSilks/GrenobleFoot_Home_Front_26_27.svg',
+  'Cottbus',
+  'https://content001.bet365.com/SoccerSilks/Energie_Cottbus_Home_Front_2627.svg',
 );
 
 const away_2 = team(
   't28',
-  'Guingamp',
-  'https://content001.bet365.com/SoccerSilks/Guingamp_Home_Front_26_27.svg',
+  'VfL Osnabruck',
+  'https://content001.bet365.com/SoccerSilks/VFL_Osnabruck_Home_26_27_front.svg',
 );
 
 export const bet_data: BetData[] = [
@@ -364,23 +364,23 @@ export const bet_data: BetData[] = [
   {
     id: 'bet-1',
     type: 'double',
-    stake: 350,
-    returns: 350 * 30 * 6,
+    stake: 300,
+    returns: 300 * 11 * 10,
     status: 'won',
     selections: [
       selection(
         's1',
-        `Draw 3-3`,
-        30,
+        `Draw 0-0`,
+        11,
         'won',
-        fixture('f1', home_1, away_1, 'Fri 04 Dec', '19:00', 'finished', [3, 3]),
+        fixture('f1', home_1, away_1, 'Fri 04 Dec', '19:00', 'finished', [0, 0]),
       ),
       selection(
         's2',
-        `${`Guingamp 2-1`}`,
-        6,
+        `${`Cottbus 2-1`}`,
+        10,
         'won',
-        fixture('f2', home_2, away_2, 'Fri 04 Dec', '19:00', 'finished', [1, 2]),
+        fixture('f2', home_2, away_2, 'Fri 04 Dec', '19:00', 'finished', [2, 1]),
       ),
     ],
   },
@@ -564,7 +564,7 @@ export const bet_data: BetData[] = [
 
 // live cash-out offers keyed by bet id (comes from your odds/cashout service, not BetData)
 export const cashout_offers: Record<string, number> = {
-  'bet-1': 350.0,
+  'bet-1': 300.0,
   'bet-2': 41.5,
   'bet-7': 18.2,
 };
