@@ -8,7 +8,7 @@ import { useState } from 'react';
 type TabType = 'Open' | 'Live' | 'Settled';
 
 const cashout_offers: Record<string, number> = {
-  'bet-1': 250.0,
+  'bet-1': 300.0,
   'bet-2': 41.5,
   'bet-7': 18.2,
 };
@@ -17,26 +17,26 @@ const cashout_offers: Record<string, number> = {
 
 const home_1 = team(
   't25',
-  'Bragantino',
-  'https://content001.bet365.com/SoccerSilks/Red%20Bull%20Bragantino_Home_25_26.svg',
+  'Arminia Bielefeld',
+  'https://content001.bet365.com/SoccerSilks/ArminiaBielfeld_Home_Front_2026.svg',
 );
 
 const away_1 = team(
   't26',
-  'Fluminense',
-  'https://content001.bet365.com/SoccerSilks/Fluminense_Home_Front_2026.svg',
+  'Dynamo Dresden',
+  'https://content001.bet365.com/SoccerSilks/Dyanmo_Dresden_Home_Front_26_27.svg',
 );
 
 const home_2 = team(
   't27',
-  'Cruzeiro',
-  'https://content001.bet365.com/SoccerSilks/Cruzeiro_Home_Front_26.svg',
+  'Cottbus',
+  'https://content001.bet365.com/SoccerSilks/Energie_Cottbus_Home_Front_2627.svg',
 );
 
 const away_2 = team(
   't28',
-  'Internacional',
-  'https://content001.bet365.com/SoccerSilks/Internacional_Home_Front_2026.svg',
+  'VfL Osnabruck',
+  'https://content001.bet365.com/SoccerSilks/VFL_Osnabruck_Home_26_27_front.svg',
 );
 
 export function CashoutPage({ word }: { word?: string }) {
@@ -47,23 +47,23 @@ export function CashoutPage({ word }: { word?: string }) {
     {
       id: 'bet-1',
       type: 'double',
-      stake: 250,
-      returns: 250 * 15 * 8,
-      status: 'won',
+      stake: 300,
+      returns: 300 * 15 * 8,
+      status: 'pending',
       selections: [
         selection(
           's1',
-          `Bragantino 2-1`,
+          `Arminia Bielefeld 2-1`,
           8,
-          'won',
-          fixture('f1', home_1, away_1, 'Wed 02 Dec', '19:30', 'finished', [2, 1]),
+          'pending',
+          fixture('f1', home_1, away_1, 'Fri 04 Dec', '12:30', 'pending', [2, 1]),
         ),
         selection(
           's2',
-          `${`Cruzeiro 3-2`}`,
+          `${`Draw 3-3`}`,
           15,
-          'won',
-          fixture('f2', home_2, away_2, 'Wed 02 Dec', '19:30', 'finished', [3, 2]),
+          'pending',
+          fixture('f2', home_2, away_2, 'Fri 04 Dec', '12:30', 'pending', [3, 2]),
         ),
       ],
     };
