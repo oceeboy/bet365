@@ -17,26 +17,26 @@ const cashout_offers: Record<string, number> = {
 
 const home_1 = team(
   't25',
-  'Arminia Bielefeld',
-  'https://content001.bet365.com/SoccerSilks/ArminiaBielfeld_Home_Front_2026.svg',
+  `O'Higgins`,
+  `https://content001.bet365.com/SoccerSilks/O'higgins_Home_Front_2026.svg`,
 );
 
 const away_1 = team(
   't26',
-  'Dynamo Dresden',
-  'https://content001.bet365.com/SoccerSilks/Dyanmo_Dresden_Home_Front_26_27.svg',
+  'Coquimbo Unido',
+  'https://content001.bet365.com/SoccerSilks/Coquimbo_Unido_Home_Front_2026.svg',
 );
 
 const home_2 = team(
   't27',
-  'Cottbus',
-  'https://content001.bet365.com/SoccerSilks/Energie_Cottbus_Home_Front_2627.svg',
+  'Universidad de Chile',
+  'https://content001.bet365.com/SoccerSilks/UniversidadChile_Home_Front_2026.svg',
 );
 
 const away_2 = team(
   't28',
-  'VfL Osnabruck',
-  'https://content001.bet365.com/SoccerSilks/VFL_Osnabruck_Home_26_27_front.svg',
+  'Union La Calera',
+  'https://content001.bet365.com/SoccerSilks/Union%20La%20Calera%20Home%20Front%202026.svg',
 );
 
 export function CashoutPage({ word }: { word?: string }) {
@@ -53,17 +53,17 @@ export function CashoutPage({ word }: { word?: string }) {
       selections: [
         selection(
           's1',
-          `Arminia Bielefeld 2-1`,
+          `O'Higgins 2-1`,
           8,
           'pending',
-          fixture('f1', home_1, away_1, 'Fri 04 Dec', '12:30', 'pending', [2, 1]),
+          fixture('f1', home_1, away_1, 'Sun 06 Dec', '16:00', 'pending', [2, 1]),
         ),
         selection(
           's2',
           `${`Draw 3-3`}`,
           15,
           'pending',
-          fixture('f2', home_2, away_2, 'Fri 04 Dec', '12:30', 'pending', [3, 2]),
+          fixture('f2', home_2, away_2, 'Sun 06 Dec', '16:00', 'pending', [3, 2]),
         ),
       ],
     };
