@@ -356,7 +356,7 @@ const home_2 = team(
 const away_2 = team(
   't28',
   'Vanspor FK',
-  'https://content001.bet365.com/SoccerSilks/VFL_Osnabruck_Home_26_27_front.svg',
+  '	https://content001.bet365.com/SoccerSilks/Soccer_Generic_Solid_Black_Front.svg',
 );
 
 export const bet_data: BetData[] = [
