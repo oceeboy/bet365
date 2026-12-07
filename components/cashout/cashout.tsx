@@ -60,7 +60,7 @@ export function CashoutPage({ word }: { word?: string }) {
         ),
         selection(
           's2',
-          `${`Draw 3-3`}`,
+          `${`Union La Calera 1-0`}`,
           13,
           'won',
           fixture('f2', home_2, away_2, 'Sun 06 Dec', '16:00', 'finished', [0, 1]),
