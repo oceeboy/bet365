@@ -337,25 +337,25 @@ const as_ostia_mare = team(
 
 const home_1 = team(
   't25',
-  'Arminia Bielefeld',
-  'https://content001.bet365.com/SoccerSilks/ArminiaBielfeld_Home_Front_2026.svg',
+  'Esenler Erokspor',
+  'https://content001.bet365.com/SoccerSilks/Soccer_Generic_Solid_SkyBlue_Front.svg',
 );
 
 const away_1 = team(
   't26',
-  'Dynamo Dresden',
-  'https://content001.bet365.com/SoccerSilks/Dyanmo_Dresden_Home_Front_26_27.svg',
+  'Pendikspor',
+  'https://content001.bet365.com/SoccerSilks/Soccer_Generic_Solid_Red_Front.svg',
 );
 
 const home_2 = team(
   't27',
-  'Cottbus',
-  'https://content001.bet365.com/SoccerSilks/Energie_Cottbus_Home_Front_2627.svg',
+  'Fatih Karagumruk',
+  'https://content001.bet365.com/SoccerSilks/Soccer_Generic_Stripes_Red_Black_Front.svg',
 );
 
 const away_2 = team(
   't28',
-  'VfL Osnabruck',
+  'Vanspor FK',
   'https://content001.bet365.com/SoccerSilks/VFL_Osnabruck_Home_26_27_front.svg',
 );
 
@@ -366,21 +366,21 @@ export const bet_data: BetData[] = [
     type: 'double',
     stake: 300,
     returns: 300 * 11 * 10,
-    status: 'won',
+    status: 'pending',
     selections: [
       selection(
         's1',
         `Draw 0-0`,
         11,
-        'won',
-        fixture('f1', home_1, away_1, 'Fri 04 Dec', '19:00', 'finished', [0, 0]),
+        'pending',
+        fixture('f1', home_1, away_1, 'Mon 07 Dec', '19:00', 'pending', [0, 0]),
       ),
       selection(
         's2',
-        `${`Cottbus 2-1`}`,
+        `${`Draw 2-2`}`,
         10,
-        'won',
-        fixture('f2', home_2, away_2, 'Fri 04 Dec', '19:00', 'finished', [2, 1]),
+        'pending',
+        fixture('f2', home_2, away_2, 'Mon 07 Dec', '19:00', 'pending', [2, 1]),
       ),
     ],
   },
