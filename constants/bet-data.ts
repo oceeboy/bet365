@@ -337,26 +337,26 @@ const as_ostia_mare = team(
 
 const home_1 = team(
   't25',
-  'Esenler Erokspor',
-  'https://content001.bet365.com/SoccerSilks/Soccer_Generic_Solid_SkyBlue_Front.svg',
+  'Barrow',
+  'https://content001.bet365.com/SoccerSilks/Barrow_Home_Front_2026.svg',
 );
 
 const away_1 = team(
   't26',
-  'Pendikspor',
-  'https://content001.bet365.com/SoccerSilks/Soccer_Generic_Solid_Red_Front.svg',
+  'Tamworth',
+  'https://content001.bet365.com/SoccerSilks/Tamworth_Home_2627_front.svg',
 );
 
 const home_2 = team(
   't27',
-  'Fatih Karagumruk',
-  'https://content001.bet365.com/SoccerSilks/Soccer_Generic_Stripes_Red_Black_Front.svg',
+  'Gateshead',
+  'https://content001.bet365.com/SoccerSilks/Gateshead_Home_2627_FRONT.svg',
 );
 
 const away_2 = team(
   't28',
-  'Vanspor FK',
-  '	https://content001.bet365.com/SoccerSilks/Soccer_Generic_Solid_Black_Front.svg',
+  'Halifax',
+  'https://content001.bet365.com/SoccerSilks/Halifx_Town_Home_2627_FRONT.svg',
 );
 
 export const bet_data: BetData[] = [
@@ -364,23 +364,23 @@ export const bet_data: BetData[] = [
   {
     id: 'bet-1',
     type: 'double',
-    stake: 300,
-    returns: 300 * 9 * 15,
-    status: 'won',
+    stake: 250,
+    returns: 250 * 9 * 15,
+    status: 'pending',
     selections: [
       selection(
         's1',
-        `Esenler Erokspor 1-0`,
+        `Draw 1-1`,
         9,
-        'won',
-        fixture('f1', home_1, away_1, 'Mon 07 Dec', '17:00', 'finished', [1, 0]),
+        'pending',
+        fixture('f1', home_1, away_1, 'Wed 09 Dec', '19:45', 'pending', [1, 0]),
       ),
       selection(
         's2',
-        `${`Fatih Karagumruk 3-1`}`,
+        `Draw 2-2`,
         15,
-        'won',
-        fixture('f2', home_2, away_2, 'Mon 07 Dec', '17:00', 'finished', [3, 1]),
+        'pending',
+        fixture('f2', home_2, away_2, 'Wed 09 Dec', '19:45', 'pending', [3, 1]),
       ),
     ],
   },
@@ -564,7 +564,7 @@ export const bet_data: BetData[] = [
 
 // live cash-out offers keyed by bet id (comes from your odds/cashout service, not BetData)
 export const cashout_offers: Record<string, number> = {
-  'bet-1': 300.0,
+  'bet-1': 250.0,
   'bet-2': 41.5,
   'bet-7': 18.2,
 };
