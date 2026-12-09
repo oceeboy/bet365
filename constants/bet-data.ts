@@ -370,7 +370,7 @@ export const bet_data: BetData[] = [
     selections: [
       selection(
         's1',
-        `Barrow 3-1`,
+        `Barrow 3-0`,
         15,
         'won',
         fixture('f1', home_1, away_1, 'Wed 09 Dec', '19:45', 'finished', [3, 0]),
