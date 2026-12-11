@@ -337,26 +337,26 @@ const as_ostia_mare = team(
 
 const home_1 = team(
   't25',
-  'Barrow',
-  'https://content001.bet365.com/SoccerSilks/Barrow_Home_Front_2026.svg',
+  'Luton',
+  'https://content001.bet365.com/SoccerSilks/Luton_Home_Front_2627_v2.svg',
 );
 
 const away_1 = team(
   't26',
-  'Tamworth',
-  'https://content001.bet365.com/SoccerSilks/Tamworth_Home_2627_front.svg',
+  'Wigan',
+  'https://content001.bet365.com/SoccerSilks/WiganAthletic_Home_Front_26_27.svg',
 );
 
 const home_2 = team(
   't27',
-  'Gateshead',
-  'https://content001.bet365.com/SoccerSilks/Gateshead_Home_2627_FRONT.svg',
+  'Mansfield',
+  'https://content001.bet365.com/SoccerSilks/Mansfield_Home_Front_26_27.svg',
 );
 
 const away_2 = team(
   't28',
-  'Halifax',
-  'https://content001.bet365.com/SoccerSilks/Halifx_Town_Home_2627_FRONT.svg',
+  'Wycombe',
+  'https://content001.bet365.com/SoccerSilks/Wycombe_Wanderers_2026_Home_Front.svg',
 );
 
 export const bet_data: BetData[] = [
@@ -364,23 +364,23 @@ export const bet_data: BetData[] = [
   {
     id: 'bet-1',
     type: 'double',
-    stake: 250,
-    returns: 250 * 8 * 15,
-    status: 'won',
+    stake: 350,
+    returns: 350 * 8 * 15,
+    status: 'pending',
     selections: [
       selection(
         's1',
-        `Barrow 3-0`,
+        `Draw 3-3`,
         15,
-        'won',
-        fixture('f1', home_1, away_1, 'Wed 09 Dec', '19:45', 'finished', [3, 0]),
+        'pending',
+        fixture('f1', home_1, away_1, 'Sat 12 Dec', '15:00', 'pending', [3, 0]),
       ),
       selection(
         's2',
         `Draw 1-1`,
         8,
-        'won',
-        fixture('f2', home_2, away_2, 'Wed 09 Dec', '19:45', 'finished', [1, 1]),
+        'pending',
+        fixture('f2', home_2, away_2, 'Sat 12 Dec', '15:00', 'pending', [1, 1]),
       ),
     ],
   },
@@ -564,7 +564,7 @@ export const bet_data: BetData[] = [
 
 // live cash-out offers keyed by bet id (comes from your odds/cashout service, not BetData)
 export const cashout_offers: Record<string, number> = {
-  'bet-1': 250.0,
+  'bet-1': 350.0,
   'bet-2': 41.5,
   'bet-7': 18.2,
 };
