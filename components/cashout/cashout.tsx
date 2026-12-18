@@ -8,7 +8,7 @@ import { useState } from 'react';
 type TabType = 'Open' | 'Live' | 'Settled';
 
 const cashout_offers: Record<string, number> = {
-  'bet-1': 300.0,
+  'bet-1': 200.0,
   'bet-2': 41.5,
   'bet-7': 18.2,
 };
@@ -17,26 +17,26 @@ const cashout_offers: Record<string, number> = {
 
 const home_1 = team(
   't25',
-  `O'Higgins`,
-  `https://content001.bet365.com/SoccerSilks/O'higgins_Home_Front_2026.svg`,
+  `Monopoli`,
+  `https://content001.bet365.com/SoccerSilks/Soccer_Generic_Solid_Green_Front.svg`,
 );
 
 const away_1 = team(
   't26',
-  'Coquimbo Unido',
-  'https://content001.bet365.com/SoccerSilks/Coquimbo_Unido_Home_Front_2026.svg',
+  'AZ Picerno ASD',
+  'https://content001.bet365.com/SoccerSilks/Soccer_Generic_Solid_Red_Front.svg',
 );
 
 const home_2 = team(
   't27',
-  'Universidad de Chile',
-  'https://content001.bet365.com/SoccerSilks/UniversidadChile_Home_Front_2026.svg',
+  'Scafatese',
+  'https://content001.bet365.com/SoccerSilks/Soccer_Generic_Hoops_Black_Blue_Front.svg',
 );
 
 const away_2 = team(
   't28',
-  'Union La Calera',
-  'https://content001.bet365.com/SoccerSilks/Union%20La%20Calera%20Home%20Front%202026.svg',
+  'AC Savoia 1908',
+  'https://content001.bet365.com/SoccerSilks/Savoia_Away_Front_2627.svg',
 );
 
 export function CashoutPage({ word }: { word?: string }) {
@@ -47,23 +47,23 @@ export function CashoutPage({ word }: { word?: string }) {
     {
       id: 'bet-1',
       type: 'double',
-      stake: 300,
-      returns: 300 * 13 * 8.3,
-      status: 'won',
+      stake: 200,
+      returns: 200 * 13 * 8.3,
+      status: 'pending',
       selections: [
         selection(
           's1',
-          `O'Higgins 2-1`,
+          `Draw 2-2`,
           8.3,
-          'won',
-          fixture('f1', home_1, away_1, 'Sun 06 Dec', '16:00', 'finished', [2, 1]),
+          'pending',
+          fixture('f1', home_1, away_1, 'Fri 18 Dec', '14:30', 'pending', [2, 1]),
         ),
         selection(
           's2',
-          `${`Union La Calera 1-0`}`,
+          `${`Draw 1-1`}`,
           13,
-          'won',
-          fixture('f2', home_2, away_2, 'Sun 06 Dec', '16:00', 'finished', [0, 1]),
+          'pending',
+          fixture('f2', home_2, away_2, 'Fri 18 Dec', '14:30', 'pending', [0, 1]),
         ),
       ],
     };
