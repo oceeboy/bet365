@@ -8,7 +8,7 @@ import { useState } from 'react';
 type TabType = 'Open' | 'Live' | 'Settled';
 
 const cashout_offers: Record<string, number> = {
-  'bet-1': 200.0,
+  'bet-1': 1000.0,
   'bet-2': 41.5,
   'bet-7': 18.2,
 };
@@ -43,27 +43,27 @@ export function CashoutPage({ word }: { word?: string }) {
   const [activeTab, setActiveTab] = useState<TabType>('Open');
 
   const bet_data: BetData =
-    // 1. every leg pending, match not started -> PENDING
+    // 1. every leg won, match not started -> won
     {
       id: 'bet-1',
       type: 'double',
-      stake: 200,
-      returns: 200 * 13 * 8.3,
-      status: 'pending',
+      stake: 1000,
+      returns: 200 * 8 * 10,
+      status: 'won',
       selections: [
         selection(
           's1',
-          `Draw 2-2`,
-          8.3,
-          'pending',
-          fixture('f1', home_1, away_1, 'Fri 18 Dec', '14:30', 'pending', [2, 1]),
+          `Monopoli 2-0`,
+          8,
+          'won',
+          fixture('f1', home_1, away_1, 'Fri 18 Dec', '14:30', 'finished', [2, 0]),
         ),
         selection(
           's2',
-          `${`Draw 1-1`}`,
-          13,
-          'pending',
-          fixture('f2', home_2, away_2, 'Fri 18 Dec', '14:30', 'pending', [0, 1]),
+          `Draw 1-1`,
+          10,
+          'won',
+          fixture('f2', home_2, away_2, 'Fri 18 Dec', '14:30', 'finished', [1, 1]),
         ),
       ],
     };
