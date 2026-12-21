@@ -366,20 +366,20 @@ export const bet_data: BetData[] = [
     type: 'double',
     stake: 300,
     returns: 300 * 15 * 40,
-    status: 'pending',
+    status: 'won',
     selections: [
       selection(
         's1',
         `CS U Craiova 6-0`,
         15,
-        'pending',
+        'won',
         fixture('f1', home_1, away_1, 'Mon 21 Dec', '18:00', 'finished', [6, 0]),
       ),
       selection(
         's2',
         `Manisa FK 6-2`,
         40,
-        'pending',
+        'won',
         fixture('f2', home_2, away_2, 'Mon 21 Dec', '17:00', 'finished', [6, 2]),
       ),
     ],
