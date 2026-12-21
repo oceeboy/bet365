@@ -113,7 +113,7 @@ export const SELECTION_TYPE_LABEL: Record<SelectionTypes['matchSelectionType'], 
 
 const money = new Intl.NumberFormat('en-US', {
   style: 'currency',
-  currency: 'GBP',
+  currency: 'GBP', // dola
   // currency: 'USD',
 });
 
